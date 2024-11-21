@@ -7,7 +7,7 @@ import sqlite3 from 'sqlite3'; // ES module import
 import path from 'path';
 
 const dbPath = path.resolve('DMS-Project.sqlite');
-
+```
 ## Purpose:
 * `sqlite3`: The SQLite library used to interface with the database.
 * `path`: Ensures a consistent file path for the SQLite database file, regardless of the operating system.
@@ -16,14 +16,15 @@ const dbPath = path.resolve('DMS-Project.sqlite');
 ***
 
 # 2. Database Connection
-`const db = new sqlite3.Database(dbPath, (err) => {
+```javascript
+const db = new sqlite3.Database(dbPath, (err) => {
     if (err) {
         console.error('Error opening database:', err.message);
     } else {
         console.log('Connected to the DMS-Project database.');
     }
 });
-`
+```
 * **Purpose:** Establishes a connection to the SQLite database.
 * **Error Handling:** Logs errors if the database cannot be opened.
 * **Success Message:** Confirms successful connection in the console.
@@ -31,7 +32,8 @@ const dbPath = path.resolve('DMS-Project.sqlite');
 ***
 
 # 3. `getPlayersBySeason` Function
-`export function getPlayersBySeason(season, filter = '') {
+```javascript
+export function getPlayersBySeason(season, filter = '') {
     return new Promise((resolve, reject) => {
         let query = 'SELECT Player, Tm FROM NFL_Player_Stats_1922 WHERE Season = ?';
         let params = [season];
@@ -50,7 +52,7 @@ const dbPath = path.resolve('DMS-Project.sqlite');
         });
     });
 }
-`
+```
 ### Purpose: Retrieves a list of players for a specific NFL season.
 ### Parameters:
 * `season:` The season to query for.
@@ -63,7 +65,8 @@ const dbPath = path.resolve('DMS-Project.sqlite');
 ***
 
 # 4. `getPlayerStats` Function
-`export function getPlayerStats(player, sortBy = 'Season', sortOrder = 'ASC', filter = '') {
+```javascript
+export function getPlayerStats(player, sortBy = 'Season', sortOrder = 'ASC', filter = '') {
     return new Promise((resolve, reject) => {
         let query = 'SELECT * FROM NFL_Player_Stats_1922 WHERE Player = ?';
         let params = [player];
@@ -84,7 +87,7 @@ const dbPath = path.resolve('DMS-Project.sqlite');
         });
     });
 }
-`
+```
 ### **Purpose:** Fetches detailed statistics for a specific player.
 ### **Parameters:**
 * `player:` The player's name to query.
@@ -99,11 +102,12 @@ const dbPath = path.resolve('DMS-Project.sqlite');
 ***
 
 # 5. Default Export
-`export default {
+```javascript
+export default {
     getPlayersBySeason,
     getPlayerStats
 };
-`
+```
 * **Purpose:** Groups the exported functions for simpler import and usage.
 * **Frontend Interaction:** These methods are accessed via window.api in the frontend (e.g., Players.vue).
 
