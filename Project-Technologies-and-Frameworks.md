@@ -28,11 +28,10 @@ Node.js provides the runtime environment required for managing the build process
 # 5. Integration and Workflow
 The following is a high-level overview of how the technologies and tools integrate:
 
-* Frontend Development: Vue.js manages the dynamic components and state, styled with CSS.
-* Desktop Application: Electron packages the web application into a native executable.
-* Build Process: Vite optimizes the application for production and speeds up the development cycle.
-* Dependencies Management: npm ensures all required libraries are installed and correctly versioned.
-* (Consider adding a diagram here to visually represent this workflow.)
+* **Frontend Development:** Vue.js manages the dynamic components and state, styled with CSS.
+* **Desktop Application:** Electron packages the web application into a native executable.
+* **Build Process:** Vite optimizes the application for production and speeds up the development cycle.
+* **Dependencies Management:** npm ensures all required libraries are installed and correctly versioned.
 
 # 6. References and Resources
 * [Vue.js Documentation](https://vuejs.org/guide/introduction.html)
