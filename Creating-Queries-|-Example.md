@@ -61,8 +61,8 @@ const query = 'SELECT Player, SUM(Touchdowns) as TotalTouchdowns FROM NFL_Player
 
 ```javascript
 const params = [playerName];
-An array containing `playerName`, which will replace the `?` in the query. This ensures safe parameter binding.
 ```
+* An array containing `playerName`, which will replace the `?` in the query. This ensures safe parameter binding.
 
 ***
 
