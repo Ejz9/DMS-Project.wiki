@@ -8,6 +8,7 @@ import path from 'path';
 
 const dbPath = path.resolve('DMS-Project.sqlite');
 `
+
 ## Purpose:
 * `sqlite3`: The SQLite library used to interface with the database.
 * `path`: Ensures a consistent file path for the SQLite database file, regardless of the operating system.
