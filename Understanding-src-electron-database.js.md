@@ -2,12 +2,11 @@
 The database.js file serves as the backend layer of the application, providing methods to interact with an SQLite database. It facilitates data fetching and manipulation, enabling the frontend to query and display relevant information. Below is a detailed analysis of its components and their roles.
 
 # 1. Imports and Initialization
-`
+```javascript
 import sqlite3 from 'sqlite3'; // ES module import
 import path from 'path';
 
 const dbPath = path.resolve('DMS-Project.sqlite');
-`
 
 ## Purpose:
 * `sqlite3`: The SQLite library used to interface with the database.
