@@ -1,5 +1,3 @@
-# Project Structure
-
 The project is organized into the following folders and files:
 
 ---
